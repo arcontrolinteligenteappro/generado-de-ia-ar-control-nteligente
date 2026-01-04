@@ -1,0 +1,8 @@
+{
+  "name": "GenAI Studio by Chrisrey91",
+  "description": "A comprehensive AI generation suite featuring Text-to-Speech, Image generation with face-reference editing, and Video generation using Gemini and Veo models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
